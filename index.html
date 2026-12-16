@@ -2,8 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>[Your Name] PR — Public Relations &amp; Communications</title>
+<title>Bit Communications — PR, Media &amp; Communications</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Bit Communications helps founders, businesses and organisations build credibility through strategic PR, sharp storytelling and our own publication, The Bit Gazette.">
 <style>
   :root{
     --paper:#f5f1e9;
@@ -60,18 +61,29 @@
       var(--paper);
   }
   .hero-content h1{
-    font-size:clamp(56px,10vw,150px);
+    font-size:clamp(44px,8vw,120px);
     font-weight:800;
-    line-height:0.95;
+    line-height:0.98;
     letter-spacing:-2px;
     color:var(--ink);
   }
   .hero-content p{
-    max-width:520px;
+    max-width:560px;
     margin-top:28px;
     font-size:17px;
     line-height:1.6;
     color:var(--muted);
+  }
+  .hero-ctas{display:flex;gap:16px;margin-top:36px;flex-wrap:wrap;}
+  .btn-primary{
+    background:var(--accent);color:var(--paper);font-weight:700;
+    padding:16px 30px;border-radius:999px;font-size:13px;text-transform:uppercase;letter-spacing:1px;
+    transition:transform .2s ease;display:inline-flex;align-items:center;gap:10px;
+  }
+  .btn-primary:hover{transform:scale(1.05);}
+  .btn-secondary{
+    border:1px solid var(--ink);padding:16px 30px;border-radius:999px;font-size:13px;
+    text-transform:uppercase;letter-spacing:1px;display:inline-flex;align-items:center;gap:10px;
   }
   .scroll-cue{
     position:absolute;bottom:28px;left:32px;
@@ -86,6 +98,16 @@
     font-size:12px;text-transform:uppercase;letter-spacing:3px;color:var(--accent);
     margin-bottom:20px;display:block;font-weight:700;
   }
+
+  /* Proof bar */
+  .proof{padding:60px 0 0;}
+  .proof-row{
+    display:flex;justify-content:center;gap:60px;flex-wrap:wrap;text-align:center;
+    border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:36px 0;
+  }
+  .proof-row .stat{display:flex;flex-direction:column;gap:6px;}
+  .proof-row .stat strong{font-size:28px;font-weight:800;color:var(--ink);}
+  .proof-row .stat span{font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--muted);}
 
   /* Approach */
   .approach{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;}
@@ -116,13 +138,14 @@
     background-size:cover;background-position:center;
     position:relative;
     background-color:#eae4d6;
-    display:flex;align-items:center;justify-content:center;
+    display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;
   }
   .service-media::before{
     content:attr(data-label);
     font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#a89c82;
   }
-  .service-info h3{font-size:30px;font-weight:700;margin-bottom:14px;color:var(--ink);}
+  .service-info h3{font-size:28px;font-weight:700;margin-bottom:10px;color:var(--ink);}
+  .service-info .tagline{font-size:15px;font-weight:700;color:var(--accent);margin-bottom:12px;}
   .service-info p{color:var(--muted);font-size:15px;line-height:1.7;margin-bottom:20px;max-width:480px;}
   .tags{display:flex;flex-wrap:wrap;gap:10px;}
   .tags span{
@@ -139,45 +162,57 @@
   .impact h2{font-size:clamp(30px,5vw,64px);font-weight:700;line-height:1.2;max-width:900px;margin:0 auto;letter-spacing:-1px;}
   .impact em{color:var(--accent);font-style:italic;}
 
+  /* Method */
+  .method-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:24px;margin-top:50px;}
+  .method-step{border-top:1px solid var(--line);padding-top:20px;}
+  .method-step .num{font-family:Georgia,serif;font-style:italic;font-size:34px;color:var(--accent);}
+  .method-step h4{font-size:17px;font-weight:700;margin:10px 0 8px;}
+  .method-step p{font-size:13px;line-height:1.6;color:var(--muted);margin-bottom:10px;}
+  .method-step .receive{font-size:12px;color:var(--ink);font-weight:700;}
+
+  /* Gazette */
+  .gazette{background:var(--ink);color:var(--paper);}
+  .gazette .wrap{padding:120px 32px;}
+  .gazette h2{font-size:clamp(30px,4.5vw,58px);font-weight:700;letter-spacing:-1px;line-height:1.1;max-width:760px;}
+  .gazette p.lead{max-width:640px;color:#cfc4a8;font-size:16px;line-height:1.7;margin-top:22px;}
+  .gazette-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:36px;}
+  .gazette-tags span{font-size:12px;padding:8px 16px;border:1px solid rgba(245,241,233,0.25);border-radius:999px;color:var(--paper);}
+  .gazette-ctas{display:flex;gap:16px;margin-top:40px;flex-wrap:wrap;}
+  .gazette-ctas a{border:1px solid var(--paper);color:var(--paper);padding:14px 26px;border-radius:999px;font-size:13px;text-transform:uppercase;letter-spacing:1px;}
+  .gazette-ctas a.filled{background:var(--accent);border-color:var(--accent);color:var(--ink);}
+
+  /* Work / case studies */
+  .work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;}
+  .work-card{border:1px solid var(--line);border-radius:14px;padding:30px;background:rgba(255,255,255,0.3);}
+  .work-card h4{font-size:12px;text-transform:uppercase;letter-spacing:1.5px;color:var(--accent);margin-bottom:10px;}
+  .work-card h3{font-size:22px;font-weight:700;margin-bottom:14px;}
+  .work-card .label{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--muted);margin-top:14px;margin-bottom:4px;}
+  .work-card p{font-size:14px;line-height:1.6;color:var(--muted);}
+  .work-card .result{font-size:14px;line-height:1.6;color:var(--ink);font-weight:600;}
+
   /* Team */
   .team-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:60px;flex-wrap:wrap;}
   .team-head h2{font-size:clamp(32px,4vw,52px);font-weight:700;letter-spacing:-1px;max-width:560px;}
   .team-head p{max-width:380px;color:var(--muted);font-size:15px;line-height:1.7;}
-  .team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;}
-  .team-card{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:4/5;}
-  .team-card .portrait{width:100%;height:100%;background:linear-gradient(160deg,#e3dcca,#cfc4a8);transition:transform .4s ease;display:flex;align-items:flex-start;justify-content:center;}
-  .team-card:hover .portrait{transform:scale(1.04);}
-  .team-caption{
-    position:absolute;left:0;right:0;bottom:0;padding:22px;
-    background:linear-gradient(180deg,transparent,rgba(26,24,19,0.82));
-  }
-  .team-caption h4{font-size:18px;font-weight:700;color:#f5f1e9;}
-  .team-caption span{font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--accent);}
 
-  /* Clients */
-  .clients-head{text-align:center;max-width:700px;margin:0 auto 60px;}
-  .clients-head p{font-size:22px;line-height:1.5;font-weight:300;color:var(--ink);}
-  .clients-head a{
-    display:inline-flex;margin-top:26px;font-size:13px;text-transform:uppercase;letter-spacing:1.5px;
-    color:var(--accent);border-bottom:1px solid var(--accent);padding-bottom:4px;
-  }
-  .logo-wall{
-    display:grid;grid-template-columns:repeat(6,1fr);gap:1px;
-    background:var(--line);border:1px solid var(--line);
-  }
-  .logo-cell{
-    background:var(--paper);aspect-ratio:2/1;display:flex;align-items:center;justify-content:center;
-    font-size:13px;letter-spacing:1px;text-transform:uppercase;color:#b0a588;
-    transition:color .2s, background .2s;
-  }
-  .logo-cell:hover{color:var(--ink);background:#ece6d8;}
+  /* Values */
+  .values-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:50px;}
+  .value-card{border-top:1px solid var(--line);padding-top:18px;}
+  .value-card strong{font-size:16px;display:block;margin-bottom:8px;}
+  .value-card span{font-size:14px;color:var(--muted);line-height:1.6;}
+
+  /* FAQ */
+  .faq-item{border-top:1px solid var(--line);padding:28px 0;}
+  .faq-item h4{font-size:17px;font-weight:700;margin-bottom:10px;}
+  .faq-item p{font-size:14px;color:var(--muted);line-height:1.7;max-width:720px;}
 
   /* Contact CTA */
   .cta{
     text-align:center;padding:200px 32px;
     background:radial-gradient(circle at 50% 30%, #efe8d8 0%, var(--paper) 70%);
   }
-  .cta h2{font-size:clamp(34px,6vw,76px);font-weight:700;line-height:1.1;letter-spacing:-1px;max-width:900px;margin:0 auto 40px;color:var(--ink);}
+  .cta h2{font-size:clamp(34px,6vw,76px);font-weight:700;line-height:1.1;letter-spacing:-1px;max-width:900px;margin:0 auto 20px;color:var(--ink);}
+  .cta p.lead{max-width:600px;margin:0 auto 40px;color:var(--muted);font-size:16px;line-height:1.7;}
   .cta-btn{
     display:inline-flex;align-items:center;gap:10px;
     background:var(--accent);color:var(--paper);font-weight:700;
@@ -203,8 +238,10 @@
     nav{display:none;}
     .menu-btn{display:block;}
     .approach, .service, .service-grid{grid-template-columns:1fr;}
-    .team-grid{grid-template-columns:1fr;}
-    .logo-wall{grid-template-columns:repeat(3,1fr);}
+    .proof-row{gap:30px;}
+    .method-grid{grid-template-columns:1fr 1fr;}
+    .work-grid{grid-template-columns:1fr;}
+    .values-grid{grid-template-columns:1fr;}
     .footer-grid{grid-template-columns:1fr 1fr;}
   }
 </style>
@@ -212,154 +249,301 @@
 <body>
 
 <header>
-  <div class="logo"><span class="logo-mark">YN</span> [Your Name] PR</div>
+  <div class="logo"><span class="logo-mark">BC</span> Bit Communications</div>
   <nav>
-    <a href="#approach">Approach</a>
+    <a href="#approach">About</a>
     <a href="#services">Services</a>
-    <a href="#team">Team</a>
-    <a href="#clients">Press &amp; Clients</a>
-    <a href="#contact" class="nav-cta">Contact Us</a>
+    <a href="#method">Method</a>
+    <a href="#gazette">The Bit Gazette</a>
+    <a href="#work">Work</a>
+    <a href="#contact" class="nav-cta">Book a Strategy Call</a>
   </nav>
   <div class="menu-btn">Menu</div>
 </header>
 
 <section class="hero">
   <div class="wrap hero-content">
-    <h1>PR that earns <em>attention.</em></h1>
-    <p>[Your Name] PR is a communications practice built on sharp media instincts, strong relationships, and clear strategy — we learn your story, your industry and your audience, and act as an extension of your team to shape how you're seen.</p>
+    <h1>PR that earns <em>attention.</em><br>Media that keeps it.</h1>
+    <p>Bit Communications helps founders, businesses and organisations build credibility through strategic PR, sharp storytelling and our own publication, The Bit Gazette.</p>
+    <div class="hero-ctas">
+      <a href="#contact" class="btn-primary">Book a Strategy Call &rarr;</a>
+      <a href="#services" class="btn-secondary">See Our Services</a>
+    </div>
   </div>
   <div class="scroll-cue"><span class="line"></span> Scroll</div>
 </section>
 
+<section class="proof wrap">
+  <div class="proof-row">
+    <div class="stat"><strong>150+</strong><span>Stories Published</span></div>
+    <div class="stat"><strong>25,000+</strong><span>Monthly Readers on The Bit Gazette</span></div>
+    <div class="stat"><strong>19</strong><span>Brands Supported</span></div>
+  </div>
+</section>
+
 <section class="approach wrap" id="approach">
   <div class="col">
-    <span class="eyebrow">Our Approach</span>
-    <h2>A communications approach that joins media relations, narrative and crisis-readiness into one coherent voice.</h2>
+    <span class="eyebrow">The Bit Communications Difference</span>
+    <h2>Most agencies pitch the media. We run one.</h2>
   </div>
   <div class="col">
-    <p>We combine strategy, storytelling and media relationships into a single, connected process — building a reputation that holds up under scrutiny and earns coverage on its own merit.</p>
-    <p>Every pitch, every statement and every relationship works together, so your organization shows up consistently wherever your audience finds it.</p>
+    <p>Bit Communications sits behind The Bit Gazette, a publication covering technology, finance, crypto, Web3 and AI. That means we know what editors want, how stories get chosen and why most press releases die unread.</p>
+    <p>We use that insight to shape your message, find the angle worth telling and put it in front of people who matter.</p>
     <div class="tagline-row">
-      <span>Creative in thinking.</span>
-      <span>Strategic in action.</span>
-      <span>Powerful in execution.</span>
+      <span>We tell the truth.</span>
+      <span>We keep standards high.</span>
+      <span>We think before we write.</span>
     </div>
   </div>
 </section>
 
 <section class="services wrap" id="services">
+  <span class="eyebrow">What We Do</span>
+  <h2 style="font-size:clamp(28px,3.5vw,42px);font-weight:700;letter-spacing:-1px;margin-bottom:20px;">Five services. One goal: a reputation people trust.</h2>
+
   <div class="service">
     <div class="service-grid" style="grid-column:1/-1;display:grid;grid-template-columns:120px 1fr 1fr;gap:40px;align-items:center;">
       <div class="service-num">01</div>
-      <div class="service-media" data-label="Media Relations"></div>
+      <div class="service-media" data-label="Public Relations Consultancy"></div>
       <div class="service-info">
-        <h3>Media Relations</h3>
-        <p>We build and maintain relationships with the journalists, editors and outlets that matter to your industry, and secure coverage that's earned, not bought.</p>
-        <div class="tags"><span>Press strategy</span><span>Media list building</span><span>Pitching</span><span>Interview prep</span><span>Press trips</span><span>Media monitoring</span></div>
+        <h3>Public Relations Consultancy</h3>
+        <div class="tagline">Build trust. Protect your name.</div>
+        <p>Reputation takes years to build and one bad headline to damage. We help you manage both. We plan your PR, shape your message, handle the media and stand beside you when things get difficult. The outcome: a credible, consistent public image that works for you before you walk into the room.</p>
+        <div class="tags"><span>PR strategy &amp; planning</span><span>Media relations</span><span>Reputation management</span><span>Stakeholder communication</span><span>Crisis communication</span></div>
       </div>
     </div>
   </div>
   <div class="service">
     <div class="service-grid" style="grid-column:1/-1;display:grid;grid-template-columns:120px 1fr 1fr;gap:40px;align-items:center;">
       <div class="service-num">02</div>
-      <div class="service-media" data-label="Press &amp; Thought Leadership"></div>
+      <div class="service-media" data-label="Marketing and Communication Consultancy"></div>
       <div class="service-info">
-        <h3>Press &amp; Thought Leadership</h3>
-        <p>From press releases to bylines and speaking opportunities, we put your leadership's voice in front of the audiences that shape opinion.</p>
-        <div class="tags"><span>Press releases</span><span>Op-eds &amp; bylines</span><span>Speaker placements</span><span>Award submissions</span><span>Executive positioning</span><span>EN/AR copywriting</span></div>
+        <h3>Marketing and Communication Consultancy</h3>
+        <div class="tagline">Make your value impossible to miss.</div>
+        <p>A great product still needs a clear story. We work out where you stand in your market, what you should say and how to say it, then turn that into campaigns that reach the right people. The outcome: a sharper brand, a clearer message and stronger recognition in your market.</p>
+        <div class="tags"><span>Brand positioning</span><span>Integrated comms planning</span><span>Campaign development</span><span>Audience strategy</span><span>Communication audits</span></div>
       </div>
     </div>
   </div>
   <div class="service">
     <div class="service-grid" style="grid-column:1/-1;display:grid;grid-template-columns:120px 1fr 1fr;gap:40px;align-items:center;">
       <div class="service-num">03</div>
-      <div class="service-media" data-label="Crisis Communications"></div>
+      <div class="service-media" data-label="Digital Publishing and News Agency"></div>
       <div class="service-info">
-        <h3>Crisis Communications</h3>
-        <p>When something goes wrong, we help you respond fast, stay consistent, and protect the reputation you've built.</p>
-        <div class="tags"><span>Crisis planning</span><span>Holding statements</span><span>Rapid response</span><span>Stakeholder messaging</span><span>Media training</span><span>Reputation monitoring</span></div>
+        <h3>Digital Publishing and News Agency</h3>
+        <div class="tagline">Real reporting. Real reach.</div>
+        <p>We operate in digital publishing and news, and we put that experience to work for our clients and partners. We cover developments, tell important stories and give industries a credible platform to be heard. The outcome: stories that inform audiences and carry the weight of real editorial standards.</p>
+        <div class="tags"><span>News reporting</span><span>Interviews &amp; features</span><span>Special reports</span><span>Editorial content</span><span>Digital publication management</span></div>
       </div>
     </div>
   </div>
   <div class="service">
     <div class="service-grid" style="grid-column:1/-1;display:grid;grid-template-columns:120px 1fr 1fr;gap:40px;align-items:center;">
       <div class="service-num">04</div>
-      <div class="service-media" data-label="Events &amp; Partnerships"></div>
+      <div class="service-media" data-label="Social Media Development and Management"></div>
       <div class="service-info">
-        <h3>Events &amp; Partnerships</h3>
-        <p>Launches, panels and press events designed to bring media, partners and audiences into the same room.</p>
-        <div class="tags"><span>Launch events</span><span>Press days</span><span>Influencer partnerships</span><span>Sponsorships</span><span>Experiential activations</span><span>Ideation</span></div>
+        <h3>Social Media Development and Management</h3>
+        <div class="tagline">Show up well, every day.</div>
+        <p>We build and manage the social platforms and digital spaces where your audience already spends time. That covers strategy, content, community and the daily work of staying consistent. The outcome: an active, engaged audience that sees you as a brand worth following.</p>
+        <div class="tags"><span>Strategy &amp; content planning</span><span>Daily community management</span><span>Platform setup</span><span>Performance reporting</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="service">
+    <div class="service-grid" style="grid-column:1/-1;display:grid;grid-template-columns:120px 1fr 1fr;gap:40px;align-items:center;">
+      <div class="service-num">05</div>
+      <div class="service-media" data-label="Journalism and Content Writing"></div>
+      <div class="service-info">
+        <h3>Journalism and Content Writing</h3>
+        <div class="tagline">Words that do a job.</div>
+        <p>Good content informs, persuades and sticks. Our writers research properly, structure clearly and write in a voice your audience will actually enjoy reading. The outcome: content that earns trust and gets read to the end.</p>
+        <div class="tags"><span>News articles &amp; features</span><span>Interviews &amp; profiles</span><span>Thought leadership</span><span>Website &amp; corporate content</span><span>Research-based reports</span></div>
       </div>
     </div>
   </div>
 </section>
 
 <section class="impact">
-  <h2>Every statement matters. Every relationship counts.<br>This is how reputation becomes <em>impact.</em></h2>
+  <h2>Every statement matters. Every relationship counts.<br>This is how a reputation becomes <em>trusted.</em></h2>
 </section>
 
-<section class="wrap" id="team" style="padding:120px 32px;">
-  <div class="team-head">
-    <h2>The person behind the work.</h2>
-    <p>[Your Name] brings [X years] of experience in media relations and strategic communications, with a track record of placing clients in [regional/national/trade] press and guiding them through high-stakes moments.</p>
-  </div>
-  <div class="team-grid" style="grid-template-columns:minmax(260px,420px);justify-content:center;">
-    <div class="team-card">
-      <div class="portrait"></div>
-      <div class="team-caption"><h4>[Your Name]</h4><span>Founder &amp; PR Consultant</span></div>
+<section class="wrap" id="method" style="padding:120px 32px;">
+  <span class="eyebrow">How We Work</span>
+  <h2 style="font-size:clamp(28px,3.5vw,42px);font-weight:700;letter-spacing:-1px;">The Bit Method. Five steps from message to momentum.</h2>
+  <p style="color:var(--muted);font-size:16px;max-width:620px;margin-top:16px;">We do not start with tactics. We start with understanding. Here is how every engagement runs.</p>
+  <div class="method-grid">
+    <div class="method-step">
+      <div class="num">01</div>
+      <h4>Listen</h4>
+      <p>We learn your business, your goals, your audience and what has or has not worked before.</p>
+      <div class="receive">You receive: a clear brief and agreed objectives.</div>
+    </div>
+    <div class="method-step">
+      <div class="num">02</div>
+      <h4>Position</h4>
+      <p>We decide what you should be known for and how to say it.</p>
+      <div class="receive">You receive: messaging framework and communication plan.</div>
+    </div>
+    <div class="method-step">
+      <div class="num">03</div>
+      <h4>Produce</h4>
+      <p>We write, edit and design the content and materials that carry your story.</p>
+      <div class="receive">You receive: finished, ready-to-use content.</div>
+    </div>
+    <div class="method-step">
+      <div class="num">04</div>
+      <h4>Place</h4>
+      <p>We get it in front of the right people, through the media, digital platforms and our own channels.</p>
+      <div class="receive">You receive: coverage, publication and active distribution.</div>
+    </div>
+    <div class="method-step">
+      <div class="num">05</div>
+      <h4>Measure</h4>
+      <p>We track what worked, report honestly and adjust.</p>
+      <div class="receive">You receive: a plain-language results report and next steps.</div>
     </div>
   </div>
 </section>
 
-<section class="wrap" id="clients">
-  <div class="clients-head">
-    <p>Trusted by brands and organizations to tell their story right — in the press, online, and in the room.</p>
-    <a href="#">View Press &amp; Clients &rarr;</a>
+<section class="gazette" id="gazette">
+  <div class="wrap">
+    <span class="eyebrow" style="color:var(--accent);">The Bit Gazette</span>
+    <h2>Technology. Finance. The stories shaping tomorrow.</h2>
+    <p class="lead">The Bit Gazette is the media publication of Bit Communications. We cover the people, ideas and developments driving technology, finance and digital innovation &mdash; and it's where our editorial standards are built and tested, which is why our clients get PR with real media understanding behind it.</p>
+    <div class="gazette-tags">
+      <span>Technology &amp; Innovation</span><span>Crypto &amp; Blockchain</span><span>Web3</span><span>Artificial Intelligence</span><span>Fintech</span><span>Business &amp; Financial Innovation</span><span>Founders &amp; Leaders</span><span>Thought Leadership</span>
+    </div>
+    <div class="gazette-ctas">
+      <a href="#" class="filled">Read The Bit Gazette &rarr;</a>
+      <a href="#">Partner With Us</a>
+    </div>
   </div>
-  <div class="logo-wall">
-    <div class="logo-cell">Press</div><div class="logo-cell">Press</div><div class="logo-cell">Client</div>
-    <div class="logo-cell">Client</div><div class="logo-cell">Press</div><div class="logo-cell">Client</div>
-    <div class="logo-cell">Client</div><div class="logo-cell">Press</div><div class="logo-cell">Client</div>
-    <div class="logo-cell">Client</div><div class="logo-cell">Client</div><div class="logo-cell">Press</div>
+</section>
+
+<section class="wrap" id="work" style="padding:120px 32px;">
+  <span class="eyebrow">Work</span>
+  <h2 style="font-size:clamp(28px,3.5vw,42px);font-weight:700;letter-spacing:-1px;margin-bottom:50px;">Results we are proud of.</h2>
+  <div class="work-grid">
+    <div class="work-card">
+      <h4>Beauty &amp; Lifestyle</h4>
+      <h3>SalonsInDubai.ae</h3>
+      <div class="label">The Challenge</div>
+      <p>Launch Dubai's largest beauty directory, with 3,100+ verified salons, spas and barbershops, and get it noticed fast.</p>
+      <div class="label">What We Did</div>
+      <p>Wrote and distributed a launch press release, securing placements across four online outlets in English and Arabic &mdash; Dubai New Style, Pan Time Arabia and Dubai Iconic Lady, all live on 16 January.</p>
+      <div class="label">The Result</div>
+      <p class="result">4 clippings, 123,738 combined monthly unique visitors, $3,000 (AED 11,019) in PR value.</p>
+    </div>
+    <div class="work-card">
+      <h4>Crypto &amp; Finance</h4>
+      <h3>HashNet</h3>
+      <div class="label">The Challenge</div>
+      <p>Turn a complex Zcash-to-Bitcoin story into a feature people would actually read.</p>
+      <div class="label">What We Did</div>
+      <p>The Bit Gazette ran a long-form feature on HashNet's Zcash-to-Bitcoin conversion, pushed across social where it picked up 15,394 Facebook and 14,041 LinkedIn views.</p>
+      <div class="label">The Result</div>
+      <p class="result">104,722 views in 104 days, averaging ~696 views a day after the launch spike.</p>
+    </div>
+    <div class="work-card">
+      <h4>Crypto &amp; Finance</h4>
+      <h3>AE Coin</h3>
+      <div class="label">The Challenge</div>
+      <p>Get news of its regulated dirham-dollar stablecoin conversion launch in front of the UAE crypto and finance audience while it was still fresh.</p>
+      <div class="label">What We Did</div>
+      <p>Published a news story covering the AE Coin and USDU conversion framework, with partner quotes and regulatory detail (Central Bank of the UAE, ADGM, VARA), tagged for discoverability.</p>
+      <div class="label">The Result</div>
+      <p class="result">47 views, plus a permanent, indexed placement on a crypto news site.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="team" style="padding:0 32px 120px;">
+  <div class="team-head">
+    <h2>Why we exist.</h2>
+    <p>A lot of strong brands stay invisible because they cannot explain themselves clearly. Others get noticed for the wrong reasons. We exist to close that gap by helping the right people understand what you do, trust it and remember it.</p>
+  </div>
+  <div class="values-grid">
+    <div class="value-card"><strong>We tell the truth.</strong><span>We will not pitch a story we would not publish ourselves.</span></div>
+    <div class="value-card"><strong>We keep standards high.</strong><span>Every piece is researched, edited and checked before it leaves our desk.</span></div>
+    <div class="value-card"><strong>We try new things.</strong><span>We test new tools, formats and platforms so clients are never late to what works.</span></div>
+    <div class="value-card"><strong>We think before we write.</strong><span>Strategy first, words second.</span></div>
+    <div class="value-card"><strong>We care about results.</strong><span>If it does not move something, we change it.</span></div>
+  </div>
+</section>
+
+<section class="wrap" id="faq" style="padding:0 32px 120px;">
+  <span class="eyebrow">FAQ</span>
+  <div class="faq-item">
+    <h4>What is Bit Communications?</h4>
+    <p>A communications and media company offering PR, marketing communications, digital publishing, social media and content services.</p>
+  </div>
+  <div class="faq-item">
+    <h4>Who do you work with?</h4>
+    <p>Founders, businesses, organisations and industry leaders who want a stronger, clearer public presence.</p>
+  </div>
+  <div class="faq-item">
+    <h4>How does an engagement start?</h4>
+    <p>With a strategy call. We learn about your goals, then send a proposal with scope, timeline and cost.</p>
+  </div>
+  <div class="faq-item">
+    <h4>How long before I see results?</h4>
+    <p>Some work, like content and social, shows movement within weeks. PR and reputation take longer. We agree realistic timelines in your proposal.</p>
+  </div>
+  <div class="faq-item">
+    <h4>Do you offer one-off projects?</h4>
+    <p>Yes. You can hire us for a single project or an ongoing retainer.</p>
+  </div>
+  <div class="faq-item">
+    <h4>Do you offer media partnerships?</h4>
+    <p>Yes. We welcome editorial, sponsorship and brand partnership enquiries.</p>
+  </div>
+  <div class="faq-item">
+    <h4>Where are you based?</h4>
+    <p>We are based in Dubai, UAE and we support clients locally and internationally.</p>
   </div>
 </section>
 
 <section class="cta" id="contact">
-  <h2>Let's connect and create what <em>sets you apart.</em></h2>
-  <a href="mailto:you@example.com" class="cta-btn">Contact Now &rarr;</a>
+  <h2>Ready to be taken <em>seriously?</em></h2>
+  <p class="lead">Tell us what you are building and who needs to hear about it. We will tell you how we would get you there.</p>
+  <a href="mailto:info@thebitgazette.com" class="cta-btn">Book a Strategy Call &rarr;</a>
 </section>
 
 <footer class="wrap">
   <div class="footer-grid">
     <div>
       <h5>Contact Us</h5>
-      <a href="mailto:you@example.com">you@example.com</a>
-      <a href="tel:+000000000">+00 000 000 0000</a>
-      <p>[Your City, Country]</p>
+      <a href="mailto:info@thebitgazette.com">info@thebitgazette.com</a>
+      <a href="tel:+971523814881">+971 52 381 4881</a>
+      <p>1B Street, Al Nahdah, UAE</p>
     </div>
     <div>
       <h5>Services</h5>
-      <a href="#services">Media Relations</a>
-      <a href="#services">Press &amp; Thought Leadership</a>
-      <a href="#services">Crisis Communications</a>
-      <a href="#services">Events &amp; Partnerships</a>
+      <a href="#services">Public Relations</a>
+      <a href="#services">Marketing &amp; Communication</a>
+      <a href="#services">Digital Publishing &amp; News</a>
+      <a href="#services">Social Media Development</a>
+      <a href="#services">Journalism &amp; Content Writing</a>
     </div>
     <div>
       <h5>Links</h5>
-      <a href="#">Home</a>
-      <a href="#clients">Clients</a>
-      <a href="#contact">Contact Us</a>
-      <a href="#approach">About Us</a>
+      <a href="#approach">About</a>
+      <a href="#method">Our Method</a>
+      <a href="#gazette">The Bit Gazette</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
     </div>
     <div>
-      <h5>Follow</h5>
-      <a href="#">Instagram</a>
+      <h5>Connect</h5>
       <a href="#">LinkedIn</a>
+      <a href="#">X</a>
+      <a href="#">Instagram</a>
+      <a href="#">Facebook</a>
     </div>
   </div>
   <div class="footer-bottom">
-    <span>&copy; 2026 [Your Name] PR</span>
-    <div class="social"><a href="#">Instagram</a><a href="#">LinkedIn</a></div>
+    <span>&copy; 2026 Bit Communications. All rights reserved.</span>
+    <div class="social"><a href="#">Privacy Policy</a><a href="#">Terms of Use</a></div>
   </div>
 </footer>
 
