@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hykze1.github.io/pr-that-earns-attention/sitemap.xml
