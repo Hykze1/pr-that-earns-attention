@@ -137,7 +137,7 @@ section{padding:120px 0;}
 .tagline-row span{font-size:14px;text-transform:uppercase;letter-spacing:1px;color:var(--ink);}
 
 /* Services */
-.services{padding-top:0;}
+.services{padding-top:70px;}
 .service{
   display:grid;grid-template-columns:0.9fr 1.3fr;gap:60px;
   padding:70px 0;border-top:1px solid var(--line);
