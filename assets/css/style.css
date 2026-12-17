@@ -343,3 +343,8 @@ footer{border-top:1px solid var(--line);padding:70px 0 30px;}
   .page-hero{padding:130px 0 70px;}
   .gazette-hero .wrap{padding:130px 32px 70px;}
 }
+@media (max-height:700px){
+  .hero{min-height:auto;padding:110px 0 60px;justify-content:center;}
+  .page-hero{padding:130px 0 70px;}
+  .gazette-hero .wrap{padding:130px 32px 70px;}
+}
