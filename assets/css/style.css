@@ -35,7 +35,7 @@ header{
   border-bottom:1px solid var(--line);
 }
 .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:1px;text-transform:uppercase;color:var(--ink);}
-.logo-mark{width:32px;height:32px;border-radius:50%;background:linear-gradient(145deg,var(--accent),var(--accent-dark));display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:var(--paper);flex-shrink:0;}
+.logo-mark{width:32px;height:32px;object-fit:contain;flex-shrink:0;}
 nav{display:flex;gap:24px;align-items:center;}
 nav a{font-size:13px;text-transform:uppercase;letter-spacing:0.6px;color:var(--ink);opacity:0.75;transition:opacity .2s;white-space:nowrap;}
 nav a:hover,nav a[aria-current="page"]{opacity:1;}
