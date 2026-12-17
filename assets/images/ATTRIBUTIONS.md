@@ -26,16 +26,17 @@ Each file below is identified by its Unsplash photo ID, which can be viewed at
 ## Team photos (assets/images/team/)
 
 Supplied directly by the client for the named individuals and used only on their own profile
-cards: jeremiah-musa.jpg, mark-frost.jpg, robert-hanvick.jpg, jegede-olajide.jpg, oladimeji-sodeke.jpg.
-These are real photographs of real people, not stock imagery, and are not reused anywhere else on
-the site.
+cards: mark-frost.jpg, robert-hanvick.jpg, jegede-olajide.jpg, oladimeji-sodeke.jpg. These are
+real photographs of real people, not stock imagery, and are not reused anywhere else on the site.
+Jeremiah Musa does not have a team card; see the note below on chainalysis-trm-labs.jpg.
 
 ## Gazette article photos (assets/images/gazette-articles/)
 
-Downloaded directly from the live articles they illustrate on thebitgazette.com, used only to
-accompany those same two stories on the Work-With-The-Gazette / latest-articles sections:
-- chainalysis-trm-labs.jpg — from thebitgazette.com's "Chainalysis sues US government..." article
-- louvre-crypto.jpg — from thebitgazette.com's "The Louvre needed police escorts..." article
+- louvre-crypto.jpg — downloaded directly from thebitgazette.com's "The Louvre needed police
+  escorts..." article, used only to accompany that story.
+- chainalysis-trm-labs.jpg — a supplied editorial/illustrative photo (not a photo taken from the
+  live article), used only as the accompanying image for the "Chainalysis sues US government..."
+  story. It is not labeled or presented as a photo of any named person.
   (converted from the site's original .avif to .jpg for broader browser support)
 
 ## Rules followed
