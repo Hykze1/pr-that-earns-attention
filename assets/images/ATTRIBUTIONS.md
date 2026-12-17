@@ -23,13 +23,29 @@ Each file below is identified by its Unsplash photo ID, which can be viewed at
 | method-cowork-cabin.jpg | photo-1522071820081-009f0129c71c | Our Method hero |
 | work-conference-room.jpg | photo-1560250097-0b93528c311a | Work page hero |
 
+## Team photos (assets/images/team/)
+
+Supplied directly by the client for the named individuals and used only on their own profile
+cards: mark-frost.jpg, robert-hanvick.jpg, jegede-olajide.jpg, oladimeji-sodeke.jpg. These are
+real photographs of real people, not stock imagery, and are not reused anywhere else on the site.
+The founder (Jeremiah Musa) has an approved biography but no supplied photo yet — his card uses
+an initials placeholder pending one.
+
+## Gazette article photos (assets/images/gazette-articles/)
+
+Downloaded directly from the live articles they illustrate on thebitgazette.com, used only to
+accompany those same two stories on the Work-With-The-Gazette / latest-articles sections:
+- chainalysis-trm-labs.jpg — from thebitgazette.com's "Chainalysis sues US government..." article
+- louvre-crypto.jpg — from thebitgazette.com's "The Louvre needed police escorts..." article
+  (converted from the site's original .avif to .jpg for broader browser support)
+
 ## Rules followed
 
 - No image is used as, or labelled as, a photograph of an actual Bit Communications founder,
-  team member, client, journalist or office. The About page's team section instead uses plain
-  CSS placeholder cards until real, approved photographs are supplied.
+  team member, client or office, except the real supplied team photos above, which are used only
+  for their own named person.
 - No client, publication or office photographs have been fabricated — the SalonsInDubai, HashNet
   and AE Coin case studies use thematically relevant stock imagery (skyline, bitcoin, finance
   chart), not depictions of the real businesses, people or premises involved.
 - Images are stored locally in this repository (not hotlinked) so the site keeps working if
-  Unsplash is unreachable, per Unsplash License terms permitting self-hosting.
+  Unsplash or thebitgazette.com is unreachable.
