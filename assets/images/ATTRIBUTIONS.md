@@ -39,9 +39,13 @@ Jeremiah Musa does not have a team card; see the note below on chainalysis-trm-l
 - chainalysis-trm-labs.jpg — a composite of two client-supplied images (a professional portrait
   and a digital-security graphic), used only as the accompanying image for the "Chainalysis sues
   US government..." story. It is not labeled or presented as a photo of any named person.
+- bank-of-russia-crypto.jpg — a client-supplied photo of the Bank of Russia building, used only
+  as the accompanying image for the "Louvre needed police escorts..." story. Note: this is a
+  low-resolution source image (a video screenshot, with the original watermark cropped out), so
+  it is noticeably softer than the site's other photos.
 
-Both the "Louvre" story and the Digital Publishing service card use gazette-hero-reading.jpg
-(the newspaper-reading hero photo) instead of a dedicated photo.
+The Digital Publishing service card uses gazette-hero-reading.jpg (the newspaper-reading hero
+photo) instead of a dedicated photo.
 
 ## Rules followed
 
