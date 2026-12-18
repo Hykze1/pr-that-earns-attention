@@ -34,9 +34,9 @@ Jeremiah Musa does not have a team card; see the note below on chainalysis-trm-l
 
 - louvre-crypto.jpg — downloaded directly from thebitgazette.com's "The Louvre needed police
   escorts..." article, used only to accompany that story.
-- chainalysis-trm-labs.jpg — a supplied editorial/illustrative photo (not a photo taken from the
-  live article), used only as the accompanying image for the "Chainalysis sues US government..."
-  story. It is not labeled or presented as a photo of any named person.
+- chainalysis-trm-labs.jpg — a composite of two client-supplied images (a professional portrait
+  and a digital-security graphic), used only as the accompanying image for the "Chainalysis sues
+  US government..." story. It is not labeled or presented as a photo of any named person.
   (converted from the site's original .avif to .jpg for broader browser support)
 
 ## Rules followed
