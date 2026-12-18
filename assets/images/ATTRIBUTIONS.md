@@ -36,12 +36,12 @@ Jeremiah Musa does not have a team card; see the note below on chainalysis-trm-l
 
 ## Gazette article photos (assets/images/gazette-articles/)
 
-- louvre-crypto.jpg — downloaded directly from thebitgazette.com's "The Louvre needed police
-  escorts..." article, used only to accompany that story.
 - chainalysis-trm-labs.jpg — a composite of two client-supplied images (a professional portrait
   and a digital-security graphic), used only as the accompanying image for the "Chainalysis sues
   US government..." story. It is not labeled or presented as a photo of any named person.
-  (converted from the site's original .avif to .jpg for broader browser support)
+
+Both the "Louvre" story and the Digital Publishing service card use gazette-hero-reading.jpg
+(the newspaper-reading hero photo) instead of a dedicated photo.
 
 ## Rules followed
 
