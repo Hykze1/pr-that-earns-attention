@@ -21,8 +21,9 @@ Each file below is identified by its Unsplash photo ID, which can be viewed at
 | method-cowork-cabin.jpg | photo-1522071820081-009f0129c71c | Our Method hero |
 | work-conference-room.jpg | photo-1560250097-0b93528c311a | Work page hero |
 
-service-boardroom-presentation.jpg is a client-supplied photo (not stock), used for both the
-Public Relations Consultancy and Digital Publishing and News Agency Services cards.
+service-boardroom-presentation.jpg is a client-supplied photo (not stock), used for the Public
+Relations Consultancy card. The Digital Publishing and News Agency Services card uses
+gazette-articles/bank-of-russia-crypto.jpg (see note above) instead of a dedicated photo.
 
 ## Team photos (assets/images/team/)
 
