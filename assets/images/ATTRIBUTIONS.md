@@ -22,8 +22,8 @@ Each file below is identified by its Unsplash photo ID, which can be viewed at
 | work-conference-room.jpg | photo-1560250097-0b93528c311a | Work page hero |
 
 service-boardroom-presentation.jpg is a client-supplied photo (not stock), used for the Public
-Relations Consultancy card. The Digital Publishing and News Agency Services card uses
-gazette-articles/bank-of-russia-crypto.jpg (see note above) instead of a dedicated photo.
+Relations Consultancy card. The Digital Publishing and News Agency Services card and the
+"Louvre" article card on gazette.html both use gazette-homepage-screenshot.jpg (see below).
 
 ## Team photos (assets/images/team/)
 
@@ -37,13 +37,14 @@ Jeremiah Musa does not have a team card; see the note below on chainalysis-trm-l
 - chainalysis-trm-labs.jpg — a composite of two client-supplied images (a professional portrait
   and a digital-security graphic), used only as the accompanying image for the "Chainalysis sues
   US government..." story. It is not labeled or presented as a photo of any named person.
-- bank-of-russia-crypto.jpg — a client-supplied photo of the Bank of Russia building, used only
-  as the accompanying image for the "Louvre needed police escorts..." story. Note: this is a
-  low-resolution source image (a video screenshot, with the original watermark cropped out), so
-  it is noticeably softer than the site's other photos.
 
-The Digital Publishing service card uses gazette-hero-reading.jpg (the newspaper-reading hero
-photo) instead of a dedicated photo.
+## Other client-supplied images
+
+- gazette-homepage-screenshot.jpg — a client-supplied screenshot of thebitgazette.com's own
+  homepage, used as the image for the Digital Publishing and News Agency Services card and for
+  the "Louvre" article card on gazette.html. It shows thebitgazette.com's real homepage layout,
+  including other real headlines and a placeholder ad banner that are part of that site's own
+  page, not claims made by this site.
 
 ## Rules followed
 
