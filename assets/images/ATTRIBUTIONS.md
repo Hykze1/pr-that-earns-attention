@@ -10,7 +10,7 @@ Each file below is identified by its Unsplash photo ID, which can be viewed at
 | hero-newspapers.jpg | photo-1504711434969-e33886168f5c | Home hero background |
 | about-dubai-skyline.jpg | photo-1512453979798-5ea266f8880c | About hero, Contact, SalonsInDubai case study |
 | about-office-desk.jpg | photo-1483058712412-4245e9b90334 | About — "Why We Exist" |
-| service-pr-microphone.jpg | photo-1478737270239-2f02b77fc618 | Public Relations Consultancy |
+| service-pr-brighter.jpg * | 8872462 | Public Relations Consultancy |
 | service-marketing-whiteboard.jpg | photo-1557804506-669a67965ba0 | Marketing and Communication Consultancy |
 | service-digital-publishing-server.jpg | photo-1573164713988-8665fc963095 | Digital Publishing and News Agency |
 | service-social-media-icons.jpg | photo-1611162617213-7d7a39e9b1d7 | Social Media Development and Management |
@@ -22,6 +22,10 @@ Each file below is identified by its Unsplash photo ID, which can be viewed at
 | method-team-overhead.jpg | photo-1519389950473-47ba0277781c | Our Method page |
 | method-cowork-cabin.jpg | photo-1522071820081-009f0129c71c | Our Method hero |
 | work-conference-room.jpg | photo-1560250097-0b93528c311a | Work page hero |
+
+\* service-pr-brighter.jpg is from Pexels, not Unsplash, and is used under the
+[Pexels License](https://www.pexels.com/license/) (free for commercial and non-commercial use, no
+attribution required). It can be viewed at `https://www.pexels.com/photo/8872462/`.
 
 ## Team photos (assets/images/team/)
 
