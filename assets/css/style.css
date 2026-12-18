@@ -139,9 +139,8 @@ section{padding:120px 0;}
 /* Services */
 .services{padding-top:70px;}
 .service{
-  display:grid;grid-template-columns:0.9fr 1.3fr;gap:60px;
+  display:block;
   padding:70px 0;border-top:1px solid var(--line);
-  align-items:center;
 }
 .service:last-child{border-bottom:1px solid var(--line);}
 .service-num{
@@ -150,20 +149,19 @@ section{padding:120px 0;}
   font-size:72px;font-weight:400;color:var(--accent);
   line-height:1;
 }
+.service-grid{display:grid;grid-template-columns:5fr 7fr;gap:56px;align-items:center;}
 .service-media{
-  width:100%;height:0;padding-top:75%;border-radius:14px;overflow:hidden;
+  width:100%;aspect-ratio:4/3;border-radius:14px;overflow:hidden;
   position:relative;background-color:#eae4d6;
 }
-.service-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+.service-media img{width:100%;height:100%;object-fit:cover;}
 .service-info h3{font-size:28px;font-weight:700;margin-bottom:18px;color:var(--ink);}
 .service-info .tagline{font-size:15px;font-weight:700;color:var(--accent);margin-bottom:20px;}
-.service-info p{color:var(--muted);font-size:15px;line-height:1.7;margin-bottom:32px;max-width:520px;}
-.tags{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px;}
+.service-info p{color:var(--muted);font-size:15px;line-height:1.7;margin-bottom:32px;max-width:580px;}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;}
 .tags span{
   font-size:12px;padding:7px 14px;border:1px solid var(--line);border-radius:999px;color:var(--ink);
 }
-.service-grid{display:grid;grid-template-columns:auto 1fr 1fr;gap:40px;align-items:center;}
-.service-grid-2col{grid-template-columns:1fr 1fr;}
 .outcome-box{border-top:1px solid var(--line);margin-top:32px;padding-top:22px;font-size:14px;color:var(--ink);line-height:1.6;}
 .outcome-box strong{color:var(--accent);}
 
@@ -333,8 +331,8 @@ footer{border-top:1px solid var(--line);padding:80px 0 30px;}
 @media (max-width:900px){
   nav{display:none;}
   .menu-btn{display:block;}
-  .approach, .service, .service-grid, .contact-grid, .vm-grid{grid-template-columns:1fr;}
-  .service-media{order:-1;}
+  .approach, .service-grid, .contact-grid, .vm-grid{grid-template-columns:1fr;}
+  .service-media{order:-1;aspect-ratio:16/10;}
   .method-grid{grid-template-columns:1fr 1fr;}
   .work-grid, .cover-grid, .team-grid{grid-template-columns:1fr;}
   .values-grid{grid-template-columns:1fr;}
