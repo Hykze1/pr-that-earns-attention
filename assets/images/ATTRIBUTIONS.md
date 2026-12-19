@@ -11,7 +11,7 @@ Each file below is identified by its Unsplash photo ID, which can be viewed at
 | about-dubai-skyline.jpg | photo-1512453979798-5ea266f8880c | About hero, Contact, SalonsInDubai case study |
 | about-office-desk.jpg | photo-1483058712412-4245e9b90334 | About — "Why We Exist" |
 | service-marketing-whiteboard.jpg | photo-1557804506-669a67965ba0 | Marketing and Communication Consultancy |
-| service-social-media-icons.jpg | photo-1611162617213-7d7a39e9b1d7 | Social Media Development and Management |
+| service-social-media-icons.jpg | photo-1611162617213-7d7a39e9b1d7 | Social Media Strategy and Management |
 | service-journalism-pen.jpg | photo-1455390582262-044cdead277a | Journalism and Content Writing |
 | gazette-hero-reading.jpg | photo-1495020689067-958852a7765e | The Bit Gazette hero |
 | gazette-bitcoin.jpg | photo-1621416894569-0f39ed31d247 | Gazette "Cryptocurrency & Blockchain", HashNet case study |
