@@ -250,9 +250,9 @@ section{padding:120px 0;}
 .metric-row span{font-size:11px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;}
 
 /* Team */
-.team-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:50px;flex-wrap:wrap;}
+.team-head{margin-bottom:50px;}
 .team-head h2{font-size:clamp(32px,4vw,52px);font-weight:700;letter-spacing:-1px;max-width:560px;}
-.team-head p{max-width:420px;color:var(--muted);font-size:15px;line-height:1.7;}
+.team-head p{max-width:420px;color:var(--muted);font-size:15px;line-height:1.7;margin-top:14px;}
 .team-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:30px;}
 .team-grid .team-card{flex:0 1 calc(33.333% - 20px);}
 .team-card{border:1px dashed var(--line);border-radius:14px;padding:34px 24px;text-align:center;background:rgba(255,255,255,0.3);}
