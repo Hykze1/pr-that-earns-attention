@@ -13,7 +13,7 @@
 <meta property="og:image" content="https://hykze1.github.io/pr-that-earns-attention/assets/images/about-dubai-skyline.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="assets/images/logo-icon.png">
-<link rel="stylesheet" href="assets/css/style.css?v=23">
+<link rel="stylesheet" href="assets/css/style.css?v=24">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -63,17 +63,15 @@
     <div>
       <!--
         FUNCTIONAL FORM NOTE:
-        This form posts to Formspree (https://formspree.io), a third-party form
-        backend suitable for a static GitHub Pages site with no server. To activate it:
-          1. Create a free Formspree account and a form for this domain.
-          2. Replace YOUR_FORM_ID below with the real form ID Formspree gives you.
-          3. Formspree will forward submissions to info@thebitgazette.com (configure
-             that recipient in the Formspree dashboard).
-        Until YOUR_FORM_ID is replaced, submissions will not send anywhere; the
-        on-page script (assets/js/site.js) blocks the submit and shows a notice
-        instead of faking a success message.
+        This form posts to FormSubmit (https://formsubmit.co), a third-party form
+        backend suitable for a static GitHub Pages site with no server. Submissions
+        are emailed to info@thebitgazette.com. The first submission after this was
+        wired up will send a one-time confirmation link to that inbox; clicking it
+        activates delivery for all future submissions.
       -->
-      <form class="enquiry" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+      <form class="enquiry" action="https://formsubmit.co/info@thebitgazette.com" method="POST">
+        <input type="hidden" name="_subject" value="New enquiry from the Bit Communications website">
+        <input type="hidden" name="_captcha" value="false">
         <div>
           <label for="name">Full name</label>
           <input type="text" id="name" name="name" required autocomplete="name">
