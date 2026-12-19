@@ -28,9 +28,9 @@ Relations Consultancy card. The Digital Publishing and News Agency Services card
 ## Team photos (assets/images/team/)
 
 Supplied directly by the client for the named individuals and used only on their own profile
-cards: mark-frost.jpg, robert-hanvick.jpg, jegede-olajide.jpg, oladimeji-sodeke.jpg. These are
-real photographs of real people, not stock imagery, and are not reused anywhere else on the site.
-Jeremiah Musa does not have a team card; see the note below on chainalysis-trm-labs.jpg.
+cards: jeremiah-musa.jpg, mark-frost.jpg, robert-hanvick.jpg, jegede-olajide.jpg,
+oladimeji-sodeke.jpg. These are real photographs of real people, not stock imagery, and are not
+reused anywhere else on the site.
 
 ## Gazette article photos (assets/images/gazette-articles/)
 
