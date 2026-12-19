@@ -338,6 +338,7 @@ footer{border-top:1px solid var(--line);padding:80px 0 30px;}
   nav{display:none;}
   .menu-btn{display:block;}
   .approach, .service-grid, .contact-grid, .vm-grid{grid-template-columns:1fr;}
+  .vm-grid{grid-auto-flow:row !important;grid-template-rows:none !important;}
   .service-grid{gap:20px;}
   .service-media{order:-1;aspect-ratio:16/10;}
   .service-media.media-full{aspect-ratio:1402/675;}
