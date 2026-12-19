@@ -264,8 +264,8 @@ section{padding:120px 0;}
 .value-card span{font-size:14px;color:var(--muted);line-height:1.6;}
 
 /* Vision/Mission */
-.vm-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;}
-.vm-card{border:1px solid var(--line);border-radius:14px;padding:34px;}
+.vm-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px;}
+.vm-card{border:1px solid var(--line);border-radius:14px;padding:17px;}
 .vm-card h4{font-size:12px;text-transform:uppercase;letter-spacing:2px;color:var(--accent);margin-bottom:14px;}
 .vm-card p{font-size:18px;line-height:1.6;font-weight:300;}
 
