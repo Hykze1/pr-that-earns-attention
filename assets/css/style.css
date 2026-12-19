@@ -88,6 +88,16 @@ nav a[aria-current="page"]{border-bottom:1px solid var(--accent);}
 }
 .hero-content h1 + p{margin-top:24px;}
 .hero-ctas{display:flex;gap:16px;margin-top:36px;flex-wrap:wrap;}
+
+.hero-dark{background:var(--ink);}
+.hero-dark .bg-img{opacity:0.45;}
+.hero-dark::after{background:linear-gradient(180deg, rgba(28,28,30,0.35), rgba(28,28,30,0.88) 85%);}
+.hero-dark .hero-content h1{color:var(--paper);}
+.hero-dark .hero-content h1 em{color:var(--accent);font-style:normal;}
+.hero-dark .hero-content p{color:#d8d0bd;}
+.hero-dark .scroll-cue{color:#d8d0bd;}
+.hero-dark .scroll-cue .line{background:#d8d0bd;}
+.hero-dark .btn-secondary{color:var(--paper);border-color:rgba(216,208,189,0.5);}
 .btn-primary{
   background:var(--accent);color:var(--paper);font-weight:700;
   padding:16px 30px;border-radius:999px;font-size:13px;text-transform:uppercase;letter-spacing:1px;
