@@ -81,11 +81,12 @@ nav a[aria-current="page"]{border-bottom:1px solid var(--accent);}
 }
 .hero-content p{
   max-width:560px;
-  margin-top:28px;
+  margin-top:14px;
   font-size:17px;
   line-height:1.6;
   color:var(--muted);
 }
+.hero-content h1 + p{margin-top:24px;}
 .hero-ctas{display:flex;gap:16px;margin-top:36px;flex-wrap:wrap;}
 .btn-primary{
   background:var(--accent);color:var(--paper);font-weight:700;
@@ -332,6 +333,7 @@ footer{border-top:1px solid var(--line);padding:80px 0 30px;}
   nav{display:none;}
   .menu-btn{display:block;}
   .approach, .service-grid, .contact-grid, .vm-grid{grid-template-columns:1fr;}
+  .service-grid{gap:20px;}
   .service-media{order:-1;aspect-ratio:16/10;}
   .method-grid{grid-template-columns:1fr 1fr;}
   .work-grid, .cover-grid, .team-grid{grid-template-columns:1fr;}
