@@ -41,4 +41,12 @@ document.addEventListener('DOMContentLoaded', function () {
       }
     });
   }
+
+  document.querySelectorAll('.read-more-toggle').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var group = btn.closest('.bio-group');
+      var expanded = group.classList.toggle('expanded');
+      btn.textContent = expanded ? 'Read less' : 'Read more';
+    });
+  });
 });
