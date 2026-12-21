@@ -46,13 +46,17 @@ reused anywhere else on the site.
   including other real headlines and a placeholder ad banner that are part of that site's own
   page, not claims made by this site.
 
+## Award photos (assets/images/awards/)
+
+- 100-under-40.jpg, forttuna-visionary-leader.jpg, forty-under-40-africa.jpg,
+  mea-african-excellence.jpg — client-supplied photographs of Jeremiah Musa's own physical award
+  trophies/plaques, used on the Awards and Achievements page (work.html), each linked to its
+  issuing organisation's own page about the award.
+
 ## Rules followed
 
 - No image is used as, or labelled as, a photograph of an actual Bit Communications founder,
-  team member, client or office, except the real supplied team photos above, which are used only
-  for their own named person.
-- No client, publication or office photographs have been fabricated — the SalonsInDubai, HashNet
-  and AE Coin case studies use thematically relevant stock imagery (skyline, bitcoin, finance
-  chart), not depictions of the real businesses, people or premises involved.
+  team member, client or office, except the real supplied team and award photos above, which are
+  used only for their own named person or award.
 - Images are stored locally in this repository (not hotlinked) so the site keeps working if
   Unsplash or thebitgazette.com is unreachable.
